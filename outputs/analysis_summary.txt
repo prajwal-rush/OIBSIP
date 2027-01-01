@@ -1,0 +1,9 @@
+RETAIL SALES EDA — SUMMARY
+Rows: 600
+Columns: 10
+Duplicate rows: 0
+Total missing cells: 0
+Total sales: 330,386.31
+Average transaction sales: 550.64
+Highest-revenue product: Laptop (93,558.16)
+Top revenue category: Electronics (282,752.20)
